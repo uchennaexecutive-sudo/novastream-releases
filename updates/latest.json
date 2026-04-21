@@ -1,0 +1,13 @@
+{
+  "version": "1.8.2",
+  "notes": "v1.8.2 - Auto-release",
+  "pub_date": "2026-04-21T21:19:53Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/uchennaexecutive-sudo/novastream-releases/releases/download/v1.8.2/NOVA-STREAM-1.8.2-portable.exe"
+    },
+    "darwin-universal": {
+      "url": "https://github.com/uchennaexecutive-sudo/novastream-releases/releases/download/v1.8.2/NOVA-STREAM-1.8.2-macos.dmg"
+    }
+  }
+}
